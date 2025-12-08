@@ -1,0 +1,42 @@
+body {
+    background: #e8e8ff;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    width: 350px;
+    margin: 40px auto;
+    border-radius: 12px;
+    border: 2px solid #c6c6ff;
+    box-shadow: 0 0 10px #d8d8ff;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #805ad5;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.post {
+    background: white;
+    width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
